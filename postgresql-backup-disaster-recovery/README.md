@@ -39,7 +39,7 @@ A backup that has never been restored is not a backup. This project:
 
 ## 2. Environment
 
-This project uses the same Docker server as [postgresql-secure-administration](https://github.com/lxppyter/postgresql-secure-administration), with its own database, `shop_recovery`. The roles from that project already exist on the server.
+This project uses the same Docker server as [postgresql-secure-administration](../postgresql-secure-administration/README.md), with its own database, `shop_recovery`. The roles from that project already exist on the server.
 
 ```mermaid
 flowchart LR

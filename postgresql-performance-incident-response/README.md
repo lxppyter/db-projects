@@ -40,7 +40,7 @@ Details: [performance results](evidence/performance-results.md) and the [inciden
 
 ## 2. Environment
 
-This project uses the same Docker server as [postgresql-secure-administration](https://github.com/lxppyter/postgresql-secure-administration), with its own database, `shop_perf`. The roles from that project already exist on the server.
+This project uses the same Docker server as [postgresql-secure-administration](../postgresql-secure-administration/README.md), with its own database, `shop_perf`. The roles from that project already exist on the server.
 
 ```mermaid
 flowchart LR

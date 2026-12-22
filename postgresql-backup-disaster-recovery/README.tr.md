@@ -39,7 +39,7 @@ Hiç geri yüklenmemiş bir yedek, yedek değildir. Bu proje:
 
 ## 2. Ortam
 
-Bu proje [postgresql-secure-administration](https://github.com/lxppyter/postgresql-secure-administration) ile aynı Docker sunucusunu kullanır, ama kendi veritabanı vardır: `shop_recovery`. O projenin rolleri sunucuda zaten mevcuttur.
+Bu proje [postgresql-secure-administration](../postgresql-secure-administration/README.tr.md) ile aynı Docker sunucusunu kullanır, ama kendi veritabanı vardır: `shop_recovery`. O projenin rolleri sunucuda zaten mevcuttur.
 
 ```mermaid
 flowchart LR

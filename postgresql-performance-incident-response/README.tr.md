@@ -40,7 +40,7 @@ Ayrıntılar: [performans sonuçları](evidence/performance-results.tr.md) ve [o
 
 ## 2. Ortam
 
-Bu proje [postgresql-secure-administration](https://github.com/lxppyter/postgresql-secure-administration) ile aynı Docker sunucusunu kullanır; kendi veritabanı `shop_perf`'tir. O projedeki roller sunucuda zaten var.
+Bu proje [postgresql-secure-administration](../postgresql-secure-administration/README.tr.md) ile aynı Docker sunucusunu kullanır; kendi veritabanı `shop_perf`'tir. O projedeki roller sunucuda zaten var.
 
 ```mermaid
 flowchart LR
